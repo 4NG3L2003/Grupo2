@@ -1,0 +1,11 @@
+Lunes:
+- Liderazgo y Gestión de Equipos | 6:30 PM - 8:00 PM
+
+Martes:
+- JavaScript Avanzado | 3:30 PM - 5:00 PM
+
+Miércoles:
+- Hojas de Estilo Avanzado | 10:15 AM - 11:45 AM
+
+Viernes:
+- Streaming | 9:00 PM - 12:00 AM

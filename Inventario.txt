@@ -1,0 +1,5 @@
+Producto: Mouse Gamer | Cantidad: 15 | Precio: S/120
+Producto: Teclado Mecánico | Cantidad: 10 | Precio: S/250
+Producto: Monitor 24 pulgadas | Cantidad: 5 | Precio: S/850
+Producto: Laptop ASUS | Cantidad: 3 | Precio: S/3200
+Producto: Audífonos RGB | Cantidad: 12 | Precio: S/180

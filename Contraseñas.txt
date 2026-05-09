@@ -1,0 +1,5 @@
+Usuario: admin | Clave: Admin123
+Usuario: invitado | Clave: Guest2025
+Usuario: prueba | Clave: Test456
+Usuario: soporte | Clave: Soporte789
+Usuario: alumno | Clave: Alumno321

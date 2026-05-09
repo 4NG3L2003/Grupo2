@@ -1,0 +1,5 @@
+- Comprar materiales para el proyecto
+- Terminar prototipo en Figma
+- Practicar JavaScript DOM
+- Revisar tareas pendientes del curso
+- Preparar presentación del sistema

@@ -1,0 +1,5 @@
+ID: 001 | Nombre: Carlos Mendoza | Correo: carlosm@gmail.com | Teléfono: 987654321
+ID: 002 | Nombre: Ana Torres | Correo: anatorres@hotmail.com | Teléfono: 912345678
+ID: 003 | Nombre: Luis Herrera | Correo: luish@gmail.com | Teléfono: 956781234
+ID: 004 | Nombre: Sofía Ramírez | Correo: sofia.r@gmail.com | Teléfono: 998877665
+ID: 005 | Nombre: Diego Flores | Correo: diegof@gmail.com | Teléfono: 934567890
